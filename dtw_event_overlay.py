@@ -325,8 +325,14 @@ def plot_aligned_traces(
 ) -> plt.Figure:
     fig, ax = plt.subplots(figsize=(10, 6))
 
+<<<<<<< HEAD
     for row in aligned:
         ax.plot(ref_time, row, color="#1f77b4", alpha=0.25, linewidth=1.0)
+=======
+    for idx, row in enumerate(aligned):
+        label = "Individual events" if idx == 0 else None
+        ax.plot(ref_time, row, color="#1f77b4", alpha=0.25, linewidth=1.0, label=label)
+>>>>>>> main
 
     ax.plot(ref_time, median_trace, color="black", linewidth=2.6, label="Median")
 

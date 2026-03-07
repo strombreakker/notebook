@@ -1,0 +1,47 @@
+# Event Key: event_00007
+# Peak Time: 0.382440 s
+# Peak Amplitude: 0.590287 nA
+# Duration: 98.2800 ms
+# Duration (samples): 1639
+# SNR: 6.9546
+# FWHM: 13.5600 ms
+# Rise Time: 75.0600 ms
+# Decay Time: 17.5200 ms
+# Asymmetry: 4.2842
+# Area Total: 320.060483
+# Area Above Baseline: 320.067947
+# Keep: True
+#
+# Context Samples: 1000 (before and after event)
+# Event Start Index (global): 5118
+# Event End Index (global): 6756
+# Context Start Index (global): 4118
+# Context End Index (global): 7756
+#
+# Baseline corrected (improved) from 10nm_AuLF_600_053_event_event_00007_2026-02-20T15-02-13.csv
+#
+# Event extracted from 10nm_AuLF_600_053_event_event_00007_2026-02-20T15-02-13.csv
+# Event source: detected
+# Event bounds (ms): start=298.320000, end=299.400000, dwell=1.140000
+# Duration: 1.140000 ms
+#
+time,amplitude
+0.2983200000,0.0233502090
+0.2983800000,0.0801239487
+0.2984400000,0.1465302006
+0.2985000000,0.2076589264
+0.2985600000,0.2495826965
+0.2986200000,0.2656823139
+0.2986800000,0.2592357964
+0.2987400000,0.2427195304
+0.2988000000,0.2335056669
+0.2988600000,0.2477075407
+0.2989200000,0.2938792249
+0.2989800000,0.3666414411
+0.2990400000,0.4463239778
+0.2991000000,0.5043571859
+0.2991600000,0.5140515663
+0.2992200000,0.4628676014
+0.2992800000,0.3585941749
+0.2993400000,0.2270140742
+0.2994000000,0.1010869290
